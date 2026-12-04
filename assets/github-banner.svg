@@ -1,1 +1,29 @@
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Muhammad Anfal, AI and Machine Learning Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050816"/><stop offset="0.6" stop-color="#0b1230"/><stop offset="1" stop-color="#190f38"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset="0.5" stop-color="#3b82f6"/><stop offset="1" stop-color="#a855f7"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#3b82f6" stroke-opacity="0.12"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="320" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+  <g stroke="url(#accent)" stroke-width="1.2" opacity="0.55" fill="none">
+    <path d="M850 80L960 60M850 80L960 160M850 80L960 260M850 160L960 60M850 160L960 160M850 160L960 260M850 240L960 60M850 240L960 160M850 240L960 260M960 60L1070 115M960 60L1070 205M960 160L1070 115M960 160L1070 205M960 260L1070 115M960 260L1070 205M1070 115L1140 160M1070 205L1140 160"/>
+  </g>
+  <g fill="#050816" stroke-width="2.5">
+    <g stroke="#22d3ee"><circle cx="850" cy="80" r="8"/><circle cx="850" cy="160" r="8"/><circle cx="850" cy="240" r="8"/></g>
+    <g stroke="#3b82f6"><circle cx="960" cy="60" r="8"/><circle cx="960" cy="160" r="8"/><circle cx="960" cy="260" r="8"/></g>
+    <g stroke="#a855f7"><circle cx="1070" cy="115" r="8"/><circle cx="1070" cy="205" r="8"/><circle cx="1140" cy="160" r="10"/></g>
+  </g>
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="70" y="98" font-size="16" letter-spacing="5" fill="#22d3ee">AI &amp; MACHINE LEARNING DEVELOPER</text>
+    <text x="66" y="178" font-size="64" font-weight="700" fill="#f8fafc">Muhammad Anfal</text>
+    <rect x="70" y="204" width="180" height="4" rx="2" fill="url(#accent)"/>
+    <text x="70" y="250" font-size="20" fill="#a5b4fc">Machine Learning  ·  NLP  ·  Data Science  ·  Pakistan</text>
+  </g>
+</svg>
