@@ -79,7 +79,8 @@ I value clear code, honest evaluation and solutions that fit the problem. I am o
 
 **Have a project or role in mind?** Send me the problem, the data you have and the result you need.
 
-- **LinkedIn:** [Muhammad Anfal](https://www.linkedin.com/in/muhammad-anfal/)
+- **LinkedIn:** [Muhammad Anfal](https://www.linkedin.com/in/muhammad-anfal-bbb2a9362
+)
 - **GitHub:** [@Anfal-04](https://github.com/Anfal-04)
 <!-- Uncomment once the repository is public:
 - **Portfolio:** [Anfal Portfolio](https://github.com/Anfal-04/Anfal-portfolio)
